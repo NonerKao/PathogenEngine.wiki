@@ -99,4 +99,4 @@ Consider the following move by the Doctor, and we can check the last special not
 
 > ;W[ii][hh][aa][ab][bb][ab][aa][aa][aa][aa]
 
-The Docker player has a right to **lock down** the world. They declare a lock down by centering their compass marker. As what we can see here, a `ii`. After declaring a lock down, the Doctor player can rotate the compass board so that they can effectively reset the starting point of their route. Instead of recording the degrees of this rotation, it is far more easier to just record the Plague's marker after a lockdown rotation, so here coms `hh`. The rest follows.
+The Doctor player has a right to **lock down** the world. They declare a lock down by centering their compass marker. As what we can see here, a `ii`. After declaring a lock down, the Doctor player can rotate the compass board so that they can effectively reset the starting point of their route. Instead of recording the degrees of this rotation, it is far more easier to just record the Plague's marker after a lockdown rotation, so here coms `hh`. The rest follows.
